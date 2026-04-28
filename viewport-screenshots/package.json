@@ -1,0 +1,13 @@
+{
+  "name": "viewport-screenshots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capture Mobile and iPad viewport PNGs for UI comparison (matches UI Env Comparator presets).",
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "viewport": "Mobile (390×844, 3×)",
+  "layout": {
+    "width": 390,
+    "height": 844
+  },
+  "deviceScaleFactor": 3,
+  "fullPage": true,
+  "captures": [
+    {
+      "env": "A",
+      "url": "https://greystar-velocity-dev.vercel.app/en/locations/united-kingdom/london/wembley-arthur-house",
+      "file": "C:\\Users\\nmirza\\OneDrive - Horizontal Integration Inc\\Documents\\AI-Cursur-Demo\\tools\\viewport-screenshots\\output\\wembley-arthur-house\\mobile\\A.png",
+      "ok": true
+    },
+    {
+      "env": "B",
+      "url": "https://www.canvas-world.com/en/locations/united-kingdom/london/wembley-arthur-house",
+      "file": "C:\\Users\\nmirza\\OneDrive - Horizontal Integration Inc\\Documents\\AI-Cursur-Demo\\tools\\viewport-screenshots\\output\\wembley-arthur-house\\mobile\\B.png",
+      "ok": true
+    }
+  ]
+}
